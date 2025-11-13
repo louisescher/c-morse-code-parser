@@ -1,0 +1,17 @@
+{
+	"files.associations": {
+		"stdbool.h": "c",
+		"map.h": "c",
+		"stdio.h": "c",
+		"consts.h": "c",
+		"util.h": "c",
+		"string.h": "c",
+		"stdlib.h": "c"
+	},
+	"github.copilot.enable": {
+		"*": false,
+		"plaintext": false,
+		"markdown": false,
+		"scminput": false
+	}
+}
